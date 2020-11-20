@@ -51,9 +51,9 @@
 | `createdAt`     | datetime      | not null              |
 | `updatedAt`     | datetime      | not null              |
 
-- `userId` references `Users` table
+- `helperId` references `Users` table
+- `helperId` references `Users` table
 - Sequelize `belongsTo` `Users` association
-- Sequelize `belongsTo` `Stories` association
 
 
 ## HelpingHands table (ratings)
@@ -68,4 +68,5 @@
 | `updatedAt`     | datetime      | not null              |
 
 - `helperId` references `Users` table
-- `helpeeId` references `Users` table
+- `helperId` references `Users` table
+- Sequelize `belongsTo` `Users` association
