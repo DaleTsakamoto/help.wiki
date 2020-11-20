@@ -6,30 +6,31 @@
       * Helpers/Helpees render a different user page
    * Demo guest login to try the site out
    * Only logged in users can give helping hands/testimony
+   * Helpees/Helpers have a short profile page with a name, email, short bio, image
+### 3. Tasks
    * Helpers/Helpees have a task list
       * Category (from a limited list? gardening/yard work, grocery shopping, misc shopping, misc. tasks(trash takeout, etc.)
       * Specifications/Notes
-   * Helpees/Helpers have a short profile page with a name, email, short bio, image
-### 3. Testimony
+### 4. Testimony
    * Logged in helper/helpee can leave testimony on each other's page
      * Testimony can be deleted or edited
-### 4. Give a Helping Hand (Search Bar)
+### 5. Give a Helping Hand (Search Bar)
    * Capability to search by any key terms
       * Two search boxes: one terms, one location
       * Filter by keywords leaving out articles (a, an, the, etc.)
-### 5. Helping Hands (Ratings)
+### 6. Helping Hands (Ratings) (optional)
    * Logged in users can like helpee pages/helper profiles
    * Helpee pages display a like count
-### 6. Map (Google API)(optional)
+### 7. Map (Google API)(optional)
    * Map that displays the helpers current location and the helpees location where they want to give a helping hand
-### 7. Misc
+### 8. Misc
    * Splash/landing page
      * Home page lists testimonies from Helpees page
      * All people can read testimonies
    * About link
    * Favicon
    * Clear out any publicly readable console.logs/errors
-### 8. Production README
+### 9. Production README
    * Brief explanation of what the app is and does
    * How to start development environment
    * Technologies used
