@@ -16,7 +16,7 @@
 - unique index on `email`
 - Sequelize `hasMany` `Tasks` association
 - Sequelize `hasMany` `HelpingHands` association
-- Sequelize `hasMany` `Comments` association
+- Sequelize `hasMany` `Testimony` association
 - Sequelize `belongsToMany` `Users` associations through `Followers`; NOTE: `foreignKey` should point to the `id` of the perspective of the `User` _being examined for the relationship_, so 
   ```
   Users.belongsToMany(models.Users, {through: Followers, as: "following", foreignKey: "followerId", otherKey: "userId"});
@@ -40,7 +40,7 @@
 - Sequelize `belongsTo` `Users` association
 
 
-## Helper Testimony table (Review)
+## Testimony table (Review)
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
@@ -56,7 +56,7 @@
 - Sequelize `belongsTo` `Stories` association
 
 
-## HelpingHands (ratings)
+## HelpingHands table (ratings)
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
