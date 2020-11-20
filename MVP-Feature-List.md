@@ -1,37 +1,34 @@
 ### 1. Hosting on Heroku
 ### 2. Users
-   * Sign up, sign in, log out, delete account
+   * Sign up, sign in, log out
       * Allow multiple of the same user name
       * Unique email
+      * Helpers/Helpees render a different user page
    * Demo guest login to try the site out
-   * Only logged in users can write/post stories, comment, like, or follow
-   * Users who choose to author stories have two public profile pages
-      * About: Picture, name, brief description, member since date, number following
-      * Follow: only if a published story, shows listing of that user's stories
-### 3. Stories
-   * Logged in users can create, edit, delete their own stories, which contain
-      * Title
-      * Subtitle(?)
-      * Author pic, name
-      * Publication date
-      * Approx. read time(based off of story length)
-      * Social media links
-   * Home page lists latest and top stories
-   * All people can read stories
-### 4. Story Comments
-   * Logged in users can create, edit, delete comments
-### 5. Followers
-   * Follow writers
-   * Feed for followed writers
-### 6. Story Likes
+   * Only logged in users can give helping hands
+   * Helpees can leave testimony for Helpers
+   * Helpees/Helpers have a short profile page with a name, email, short bio, image
+### 3. Helpees Page
+   * Logged in users can create, edit, delete their tasks
+      * Category (from a limited list? gardening/yard work, grocery shopping, misc shopping, misc. tasks(trash takeout, etc.)
+      * Specifications/Notes
+   * Home page lists testimonies from Helpees page
+   * All people can read testimonies
+### 4. Give a Helping Hand (Search Bar)
+   * Capability to search by any key terms
+      * Two search boxes: one terms, one location
+      * Filter by keywords leaving out articles (a, an, the, etc.)
+### 5. Map (Google API)
+   * Map that displays the helpers current location and the helpees location where they want to give a helping hand
+### 5. Helping Hands (Ratings)
    * Logged in users can like stories
    * Stories display a like count
-### 7. Misc
+### 6. Misc
    * Splash/landing page
    * About link
    * Favicon
    * Clear out any publicly readable console.logs/errors
-### 8. Production README
+### 7. Production README
    * Brief explanation of what the app is and does
    * How to start development environment
    * Technologies used
@@ -40,6 +37,4 @@
    * Discussion of two features that show off the team's technical abilities
    * Discussion of both challenges faced and the way the team solved them
    * Code snippets to highlight the best code
-
-[Bonus Features](https://github.com/scottgit/Infinium/wiki/Bonus-Features-Under-Considertation)
   
