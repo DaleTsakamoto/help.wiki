@@ -21,9 +21,13 @@
   ```
   Users.belongsToMany(models.Users, {through: HelpingHands, as: "helperId", foreignKey: "helpeeId", otherKey: "helperId"});
   Users.belongsToMany(models.Users, {through: HelpingHands, as: "helpeeId", foreignKey: "helperId", otherKey: "helpeeId"});
+  Users.belongsToMany(models.Users, {through: Tasks, as: "helperId", foreignKey: "helpeeId", otherKey: "helperId"});
+  Users.belongsToMany(models.Users, {through: Tasks, as: "helpeeId", foreignKey: "helperId", otherKey: "helpeeId"});
+  Users.belongsToMany(models.Users, {through: Testimonies, as: "helperId", foreignKey: "helpeeId", otherKey: "helperId"});
+  Users.belongsToMany(models.Users, {through: Testimonies, as: "helpeeId", foreignKey: "helperId", otherKey: "helpeeId"});
   ```
 
-## Tasks List
+## Tasks
 | **column name**  | **data type** | **details**           |
 | ---------------- | ------------- | --------------------- |
 | `id`             | integer       | not null, primary key |
@@ -40,7 +44,7 @@
 -  Sequelize `belongsTo` `Users` association
 
 
-## Testimony table (Review)
+## Testimonies table (Review)
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
