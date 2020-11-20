@@ -60,7 +60,7 @@
 - Sequelize `belongsTo` `Users` association
 
 
-## HelpingHands table (ratings)
+## HelpingHands table (Ratings)
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
