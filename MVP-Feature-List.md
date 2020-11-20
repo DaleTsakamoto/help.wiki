@@ -18,17 +18,17 @@
    * Capability to search by any key terms
       * Two search boxes: one terms, one location
       * Filter by keywords leaving out articles (a, an, the, etc.)
-### 5. Map (Google API)
-   * Map that displays the helpers current location and the helpees location where they want to give a helping hand
 ### 5. Helping Hands (Ratings)
    * Logged in users can like stories
    * Stories display a like count
-### 6. Misc
+### 6. Map (Google API)(optional)
+   * Map that displays the helpers current location and the helpees location where they want to give a helping hand
+### 7. Misc
    * Splash/landing page
    * About link
    * Favicon
    * Clear out any publicly readable console.logs/errors
-### 7. Production README
+### 8. Production README
    * Brief explanation of what the app is and does
    * How to start development environment
    * Technologies used
