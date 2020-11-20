@@ -61,7 +61,7 @@
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
 | `id`            | integer       | not null, primary key |
-| `hands`         | integer       | not null              |
+| `hands`         | integer(1, 5) | not null              |
 | `helperId`      | integer       | not null, foreign key |
 | `helpeeId`      | integer       | not null, foreign key |
 | `createdAt`     | datetime      | not null              |
