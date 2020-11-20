@@ -28,43 +28,6 @@
   ```
 
 
-## Stories table
-
-| **column name**  | **data type** | **details**           |
-| ---------------- | ------------- | --------------------- |
-| `id`             | integer       | not null, primary key |
-| `draft`          | text          |(null after published) |
-| `published`      | text          |(null until published) |
-| `title`          | string(100)   | not null              |
-| `subtitle`       | string(100)   |                       |
-| `imageLink`      | string(255)   |                       |
-| `userId`         | integer       | not null, foreign key |
-| `publishAfter`   | datetime      |                       |
-| `createdAt`      | datetime      | not null              |
-| `updatedAt`      | datetime      | not null              |
-
-- `publishAfter` is reserved for future expansion to set a date/time for a story to publish in the future
-- `userId` references `Users` table
-- Sequelize `belongsTo` `Users` association
-- Sequelize `hasMany` `Likes` association
-- Sequelize `hasMany` `Comments` association
-
-## Story Comments table 
-
-| **column name** | **data type** | **details**           |
-| --------------- | ------------- | --------------------- |
-| `id`            | integer       | not null, primary key |
-| `comment`       | string(255)   | not null              |
-| `storyId`       | integer       | not null, foreign key |
-| `userId`        | integer       | not null, foreign key |
-| `createdAt`     | datetime      | not null              |
-| `updatedAt`     | datetime      | not null              |
-
-- `userId` references `Users` table
-- `storyId` references `Stories` table
-- Sequelize `belongsTo` `Users` association
-- Sequelize `belongsTo` `Stories` association
-
 ## Story Likes table
 
 | **column name** | **data type** | **details**           |
