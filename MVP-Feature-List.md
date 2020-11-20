@@ -12,6 +12,7 @@
    * Helpees/Helpers have a short profile page with a name, email, short bio, image
 ### 3. Testimony
    * Logged in helper/helpee can leave testimony on each other's page
+     * Testimony can be deleted or edited
 ### 4. Give a Helping Hand (Search Bar)
    * Capability to search by any key terms
       * Two search boxes: one terms, one location
