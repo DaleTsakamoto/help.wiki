@@ -3,8 +3,8 @@
 | **column name**  | **data type** | **details**           |
 | ---------------- | ------------- | --------------------- |
 | `id`             | integer       | not null, primary key |
-| `username`       | string(64)    | not null              |
-| `email`          | string(64)    | not null, unique      |
+| `username`       | string(50)    | not null              |
+| `email`          | string(50)    | not null, unique      |
 | `helpType`       | boolean       | not null              |
 | `hashedPassword` | binary string | not null              |
 | `avatar`         | string(255)   |                       |
@@ -27,7 +27,7 @@
 | **column name**  | **data type** | **details**           |
 | ---------------- | ------------- | --------------------- |
 | `id`             | integer       | not null, primary key |
-| `category`       | string(64)    | not null              |
+| `category`       | string(50)    | not null              |
 | `details`        | text          |                       |
 | `mapUrl`         | string(255)   |                       |
 | `helperId`       | integer       | not null, foreign key |
