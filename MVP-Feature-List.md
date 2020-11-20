@@ -5,7 +5,7 @@
       * Unique email
       * Helpers/Helpees render a different user page
    * Demo guest login to try the site out
-   * Only logged in users can give helping hands
+   * Only logged in users can give helping hands/testimony
    * Helpers/Helpees have a task list
       * Category (from a limited list? gardening/yard work, grocery shopping, misc shopping, misc. tasks(trash takeout, etc.)
       * Specifications/Notes
