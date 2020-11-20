@@ -6,12 +6,12 @@
       * Helpers/Helpees render a different user page
    * Demo guest login to try the site out
    * Only logged in users can give helping hands
-   * Helpees can leave testimony for Helpers
-   * Helpees/Helpers have a short profile page with a name, email, short bio, image
-### 3. Helpees Page
-   * Logged in users can create, edit, delete their tasks
+   * Helpers/Helpees have a task list
       * Category (from a limited list? gardening/yard work, grocery shopping, misc shopping, misc. tasks(trash takeout, etc.)
       * Specifications/Notes
+   * Helpees/Helpers have a short profile page with a name, email, short bio, image
+### 3. Testimony
+   * Logged in helper/helpee can leave testimony on each other's page
 ### 4. Give a Helping Hand (Search Bar)
    * Capability to search by any key terms
       * Two search boxes: one terms, one location
