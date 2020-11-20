@@ -19,8 +19,8 @@
       * Two search boxes: one terms, one location
       * Filter by keywords leaving out articles (a, an, the, etc.)
 ### 5. Helping Hands (Ratings)
-   * Logged in users can like stories
-   * Stories display a like count
+   * Logged in users can like helpee pages/helper profiles
+   * Helpee pages display a like count
 ### 6. Map (Google API)(optional)
    * Map that displays the helpers current location and the helpees location where they want to give a helping hand
 ### 7. Misc
