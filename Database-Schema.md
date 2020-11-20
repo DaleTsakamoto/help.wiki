@@ -5,6 +5,7 @@
 | `id`             | integer       | not null, primary key |
 | `username`       | string(64)    | not null              |
 | `email`          | string(64)    | not null, unique      |
+| `helpType`       | boolean       | not null              |
 | `hashedPassword` | binary string | not null              |
 | `avatar`         | string(255)   |                       |
 | `bio`            | test          |                       |
@@ -13,65 +14,58 @@
 
 - unique index on `username`
 - unique index on `email`
-- Sequelize `hasMany` `Stories` association
-- Sequelize `hasMany` `Likes` association
+- Sequelize `hasMany` `Tasks` association
+- Sequelize `hasMany` `HelpingHands` association
 - Sequelize `hasMany` `Comments` association
 - Sequelize `belongsToMany` `Users` associations through `Followers`; NOTE: `foreignKey` should point to the `id` of the perspective of the `User` _being examined for the relationship_, so 
-
-   1\. for _following_ someone else, "I" (my `id`) is the `foreignKey` and in that relation is in the `followerId` position on the `Followers` table, while who I am following is the `otherKey` set to that other user's `userId`, then
-
-   2\. for who is a _follower_ of "me" (my `id`), again, is the `foreignKey` and in that relation is in the `userId` position on the `Followers` table, while who is my follower is the `otherKey` and has their `id` in the `followerId` position of the table. Here is the example layout of that relation:
   ```
   Users.belongsToMany(models.Users, {through: Followers, as: "following", foreignKey: "followerId", otherKey: "userId"});
   Users.belongsToMany(models.Users, {through: Followers, as: "followers", foreignKey: "userId", otherKey: "followerId"});
   ```
 
-## Helpees Task List
+## Tasks List
 | **column name**  | **data type** | **details**           |
 | ---------------- | ------------- | --------------------- |
 | `id`             | integer       | not null, primary key |
 | `category`       | string(64)    | not null              |
 | `details`        | text          |                       |
 | `mapUrl`         | string(255)   |                       |
-| `userId`         | integer       | not null, foreign key |
+| `helperId`       | integer       | not null, foreign key |
+| `helpeeId`       | integer       | not null, foreign key |
 | `createdAt`      | datetime      | not null              |
 | `updatedAt`      | datetime      | not null              |
 
-- `publishAfter` is reserved for future expansion to set a date/time for a story to publish in the future
-- `userId` references `Users` table
+- `helperId` references `Users` table
+- `helpeeId` references `Users` table
 - Sequelize `belongsTo` `Users` association
-- Sequelize `hasMany` `Likes` association
-- Sequelize `hasMany` `Comments` association
 
 
-## Helper Testimony table (Review/Ratings)
+## Helper Testimony table (Review)
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
 | `id`            | integer       | not null, primary key |
 | `comment`       | string(255)   | not null              |
-| `storyId`       | integer       | not null, foreign key |
-| `userId`        | integer       | not null, foreign key |
+| `helperId`      | integer       | not null, foreign key |
+| `helpeeId`      | integer       | not null, foreign key |
 | `createdAt`     | datetime      | not null              |
 | `updatedAt`     | datetime      | not null              |
 
 - `userId` references `Users` table
-- `storyId` references `Stories` table
 - Sequelize `belongsTo` `Users` association
 - Sequelize `belongsTo` `Stories` association
 
 
-## Helper/Helpee ratings table
+## HelpingHands (ratings)
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
 | `id`            | integer       | not null, primary key |
-| `userId`        | integer       | not null, foreign key |
-| `followerId`    | integer       | not null, foreign key |
+| `hands`         | integer       | not null              |
+| `helperId`      | integer       | not null, foreign key |
+| `helpeeId`      | integer       | not null, foreign key |
 | `createdAt`     | datetime      | not null              |
 | `updatedAt`     | datetime      | not null              |
 
-- `userId` references `Users` table
-- `followerId` references `Users` table
-- Sequelize: As a join table, this actually has no associations itself, but uses associations for the table(s) involved (so in this case Users only, see code posted in users)
-
+- `helperId` references `Users` table
+- `helpeeId` references `Users` table
