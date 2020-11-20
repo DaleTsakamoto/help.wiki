@@ -8,7 +8,7 @@
 | `helpType`       | boolean       | not null              |
 | `hashedPassword` | binary string | not null              |
 | `avatar`         | string(255)   |                       |
-| `bio`            | test          |                       |
+| `bio`            | text          |                       |
 | `createdAt`      | datetime      | not null              |
 | `updatedAt`      | datetime      | not null              |
 
@@ -17,10 +17,10 @@
 - Sequelize `hasMany` `Tasks` association
 - Sequelize `hasMany` `HelpingHands` association
 - Sequelize `hasMany` `Testimony` association
-- Sequelize `belongsToMany` `Users` associations through `Followers`; NOTE: `foreignKey` should point to the `id` of the perspective of the `User` _being examined for the relationship_, so 
+- Sequelize `belongsToMany` `Users` associations through `HelpingHands`; NOTE: `foreignKey` should point to the `id` of the perspective of the `User` _being examined for the relationship_, so 
   ```
-  Users.belongsToMany(models.Users, {through: Followers, as: "following", foreignKey: "followerId", otherKey: "userId"});
-  Users.belongsToMany(models.Users, {through: Followers, as: "followers", foreignKey: "userId", otherKey: "followerId"});
+  Users.belongsToMany(models.Users, {through: HelpingHands, as: "helperId", foreignKey: "helpeeId", otherKey: "helperId"});
+  Users.belongsToMany(models.Users, {through: HelpingHands, as: "helpeeId", foreignKey: "helperId", otherKey: "helpeeId"});
   ```
 
 ## Tasks List
@@ -37,7 +37,7 @@
 
 - `helperId` references `Users` table
 - `helpeeId` references `Users` table
-- Sequelize `belongsTo` `Users` association
+-  Sequelize `belongsTo` `Users` association
 
 
 ## Testimony table (Review)
