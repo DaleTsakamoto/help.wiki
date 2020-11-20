@@ -10,7 +10,7 @@
       * Category (from a limited list? gardening/yard work, grocery shopping, misc shopping, misc. tasks(trash takeout, etc.)
       * Specifications/Notes
    * Helpees/Helpers have a short profile page with a name, email, short bio, image
-### 3. Testimony
+### 3. Help Page/Testimony
    * Logged in helper/helpee can leave testimony on each other's page
      * Testimony can be deleted or edited
 ### 4. Give a Helping Hand (Search Bar)
