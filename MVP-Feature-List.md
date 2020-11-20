@@ -12,8 +12,6 @@
    * Logged in users can create, edit, delete their tasks
       * Category (from a limited list? gardening/yard work, grocery shopping, misc shopping, misc. tasks(trash takeout, etc.)
       * Specifications/Notes
-   * Home page lists testimonies from Helpees page
-   * All people can read testimonies
 ### 4. Give a Helping Hand (Search Bar)
    * Capability to search by any key terms
       * Two search boxes: one terms, one location
@@ -25,6 +23,8 @@
    * Map that displays the helpers current location and the helpees location where they want to give a helping hand
 ### 7. Misc
    * Splash/landing page
+     * Home page lists testimonies from Helpees page
+     * All people can read testimonies
    * About link
    * Favicon
    * Clear out any publicly readable console.logs/errors
