@@ -3,15 +3,14 @@
 | **column name**  | **data type** | **details**           |
 | ---------------- | ------------- | --------------------- |
 | `id`             | integer       | not null, primary key |
-| `username`       | string(50)    | not null, unique      |
-| `email`          | string(50)    | not null, unique      |
+| `username`       | string(64)    | not null              |
+| `email`          | string(64)    | not null, unique      |
 | `hashedPassword` | binary string | not null              |
 | `avatar`         | string(255)   |                       |
-| `description`    | string(255)   |                       |
+| `bio`            | test          |                       |
 | `createdAt`      | datetime      | not null              |
 | `updatedAt`      | datetime      | not null              |
 
-- both `avatar` and `description` are designed for future expansion of the user profile to set their own picture and brief "about"
 - unique index on `username`
 - unique index on `email`
 - Sequelize `hasMany` `Stories` association
@@ -27,19 +26,14 @@
   Users.belongsToMany(models.Users, {through: Followers, as: "followers", foreignKey: "userId", otherKey: "followerId"});
   ```
 
-
-## Stories table
-
+## Helpees Task List
 | **column name**  | **data type** | **details**           |
 | ---------------- | ------------- | --------------------- |
 | `id`             | integer       | not null, primary key |
-| `draft`          | text          |(null after published) |
-| `published`      | text          |(null until published) |
-| `title`          | string(100)   | not null              |
-| `subtitle`       | string(100)   |                       |
-| `imageLink`      | string(255)   |                       |
+| `category`       | string(64)    | not null              |
+| `details`        | text          |                       |
+| `mapUrl`         | string(255)   |                       |
 | `userId`         | integer       | not null, foreign key |
-| `publishAfter`   | datetime      |                       |
 | `createdAt`      | datetime      | not null              |
 | `updatedAt`      | datetime      | not null              |
 
